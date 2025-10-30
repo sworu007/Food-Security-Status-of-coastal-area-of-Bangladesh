@@ -1,0 +1,1 @@
+From the row data, apply preprocessing, feature engineering, model training and evaluation. Then find out the SHAP value and visualize feature importance and also depict the confution matrix to know it's performance.
